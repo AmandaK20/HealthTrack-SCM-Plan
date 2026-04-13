@@ -1,0 +1,8 @@
+# The Tech Lead owns the SCM Plan itself
+README.md @AmandaK20
+
+# The Database Team owns all SQL files
+*.sql @AmandaK20
+
+# The Frontend Team owns all Javascript
+*.js @AmandaK20
